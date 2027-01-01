@@ -2,7 +2,7 @@
 
 Online store: React frontend, Spring Boot backend, MySQL database.
 
-The frontend is complete and runs on mock data. The backend has only its shared base. Each member now builds one module on their own branch.
+The frontend is complete and runs on mock data. The backend is not started yet. The team builds it step by step, one module per member.
 
 ## Run the frontend
 
@@ -18,25 +18,9 @@ Open http://localhost:5173. Test logins: `customer@gmail.com` / `customer123` an
 
 Mock data stays in your browser. To start again, clear the site data for localhost.
 
-## Run the backend
+## The backend
 
-Needs Java 17 or newer, Maven and MySQL 8.
-
-```
-mysql -u root -p < db/schema.sql
-mysql -u root -p < db/seed.sql
-```
-
-Set your MySQL password, then start the server.
-
-```
-# Windows PowerShell:  $env:DB_PASSWORD="your password"
-# macOS or Linux:      export DB_PASSWORD="your password"
-cd backend
-mvn spring-boot:run
-```
-
-Open http://localhost:8080/api/health. It should show `"status":"ok"` and 12 products.
+Not started yet. It will use Java, Spring Boot and MySQL, as the requirements say. The frontend expects it at `http://localhost:8080`, with every path starting with `/api`. [docs/API.md](docs/API.md) lists the endpoints the screens call.
 
 ## Who builds what
 
@@ -74,7 +58,7 @@ git push -u origin feature/products
 When a part works, open a pull request into `main` and let one other member read it.
 
 - Stay inside your module's folders, and conflicts will be rare.
-- `db/`, `docs/API.md`, `backend/.../common` and `frontend/src/shared` belong to everyone. Tell the group before changing them.
+- `docs/API.md` and `frontend/src/shared` belong to everyone. Tell the group before changing them.
 - Never commit passwords or keys.
 
 ## Folders
@@ -84,12 +68,9 @@ frontend/src/app        header, page layouts, routes
 frontend/src/features   screens, one folder per module
 frontend/src/api        calls to the backend, and the mock
 frontend/src/shared     buttons, fields, messages, helpers
-backend/src/main/java/com/shopease/common    error format, current user
-backend/src/main/java/com/shopease/<module>  your code
-db                      tables and sample data
 docs                    API contract and task sheets
 ```
 
 ## Before going live
 
-The requirements also ask for these, and nobody owns them yet: HTTPS, database backups, failover, and security checks. Also remove the test logins from `Login.jsx` and `db/seed.sql`, and replace the test payment.
+The requirements also ask for these, and nobody owns them yet: HTTPS, database backups, failover, and security checks. Also remove the test logins from `Login.jsx`, and replace the test payment.
