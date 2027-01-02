@@ -2,7 +2,7 @@ import { Heart } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useToast } from "../../shared/toast";
 import { useAuth } from "../auth-users/auth";
-import { useWishlist } from "./wishlist";
+import { useWishlist } from "./useWishlist";
 
 export default function WishlistButton({ product, withText }) {
   const { user } = useAuth();

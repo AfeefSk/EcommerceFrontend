@@ -1,6 +1,6 @@
 import { Empty } from "../../shared/ui";
 import ProductCard from "../products/ProductCard";
-import { useWishlist } from "./wishlist";
+import { useWishlist } from "./useWishlist";
 
 export default function Wishlist() {
   const { products } = useWishlist();

@@ -4,7 +4,7 @@ import { plural, rupees } from "../../shared/format";
 import ProductImage from "../../shared/ProductImage";
 import { useToast } from "../../shared/toast";
 import { Empty, Quantity } from "../../shared/ui";
-import { useCart } from "./cart";
+import { useCart } from "./useCart";
 
 export default function Cart() {
   const { items, itemCount, total, ready, setQuantity, remove } = useCart();

@@ -3,7 +3,7 @@ import { addCartItem, getCart, removeCartItem, setCartItem } from "../../api/car
 import { storage } from "../../api/session";
 import { useToast } from "../../shared/toast";
 import { useAuth } from "../auth-users/auth";
-import { CartContext } from "./cart";
+import { CartContext } from "./useCart";
 
 // Customers: the cart is on the server, so it follows them to other devices.
 // Guests: the cart is kept in this browser and moves to the server when they log in.

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useToast } from "../../shared/toast";
 import { useAuth } from "../auth-users/auth";
-import { useCart } from "./cart";
+import { useCart } from "./useCart";
 
 export default function AddToCart({ product, small, buyNow }) {
   const { user } = useAuth();

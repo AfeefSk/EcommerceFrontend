@@ -7,7 +7,7 @@ import { useToast } from "../../shared/toast";
 import { useLoad } from "../../shared/useLoad";
 import { Empty, Loaded } from "../../shared/ui";
 import AddressForm from "../profile/AddressForm";
-import { useCart } from "./cart";
+import { useCart } from "./useCart";
 
 const METHODS = [
   ["UPI", "UPI", "Pay with a test screen"],

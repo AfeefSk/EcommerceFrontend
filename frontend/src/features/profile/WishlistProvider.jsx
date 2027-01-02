@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { addToWishlist, listWishlist, removeFromWishlist } from "../../api/profile";
 import { useToast } from "../../shared/toast";
 import { useAuth } from "../auth-users/auth";
-import { WishlistContext } from "./wishlist";
+import { WishlistContext } from "./useWishlist";
 
 export default function WishlistProvider({ children }) {
   const { user } = useAuth();

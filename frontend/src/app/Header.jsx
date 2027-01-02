@@ -4,7 +4,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from "react-router-do
 import { listCategories } from "../api/products";
 import { useLoad } from "../shared/useLoad";
 import { useAuth } from "../features/auth-users/auth";
-import { useCart } from "../features/cart-checkout/cart";
+import { useCart } from "../features/cart-checkout/useCart";
 
 function SearchBox({ initial }) {
   const [text, setText] = useState(initial);
